@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #1B1B1B;
+  color: #EEEEEE;
+}
+header {
+  background: #111;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo { height:60px; }
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+nav ul li {
+  display: inline-block;
+  margin: 0 10px;
+}
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+nav ul li a.active,
+nav ul li a:hover {
+  color: #FFCC00;
+}
+.hero {
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  text-align: center;
+  padding: 120px 20px;
+}
+.hero h2 { font-family: 'Orbitron', sans-serif; font-size: 48px; margin: 0 0 10px; color:#FFCC00; }
+.hero p { margin:0 0 20px; }
+.hero .btn {
+  display: inline-block;
+  padding: 12px 26px;
+  background: #FFCC00;
+  color: #111;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+}
+section { padding: 50px 20px; text-align: center; }
+.services { display:flex; flex-wrap:wrap; justify-content:center; }
+.card {
+  background: #222;
+  margin: 15px;
+  padding: 20px;
+  width: 320px;
+  border-radius: 12px;
+  box-shadow: 0 0 14px rgba(0,0,0,0.6);
+}
+.card img { width:100%; border-radius:8px; }
+.gallery img { width:320px; height:214px; margin:10px; border-radius:8px; object-fit:cover; transition: transform 0.3s; }
+.gallery img:hover { transform: scale(1.04); }
+.contact form { max-width:400px; margin:auto; display:flex; flex-direction:column; }
+.contact input, .contact textarea { margin:10px 0; padding:12px; border:none; border-radius:6px; }
+.contact button { background:#FFCC00; border:none; padding:12px; cursor:pointer; border-radius:6px; font-weight:700; }
+footer { background:#0f0f0f; text-align:center; padding:12px; color:#aaa; }
+body { opacity:0; transition: opacity 0.9s ease; }
+body.page-loaded { opacity:1; }
+.fade-in { opacity:0; transform: translateY(30px); transition: opacity 1s ease, transform 1s ease; }
+.fade-in.appear { opacity:1; transform: translateY(0); }
+.card:hover { transform: translateY(-6px); transition: all .25s ease; box-shadow: 0 0 20px #FFCC00; }
+.btn { transition: transform 0.18s ease; }
+.btn:hover { transform: scale(1.04); }
+@media (max-width:800px){
+  .hero { padding:80px 20px; }
+  .gallery img, .card { width:90%; }
+  nav ul li { display:block; margin:6px 0; }
+  header { flex-direction:column; align-items:flex-start; gap:10px; }
+}

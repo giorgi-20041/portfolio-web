@@ -1,0 +1,10 @@
+#!/bin/bash
+# This script downloads suggested royalty-free welding photos into images/.
+# Run it in the project root: bash download_images.sh
+mkdir -p images
+curl -L -o images/hero_welding.jpg "https://images.pexels.com/photos/3844586/pexels-photo-3844586.jpeg"
+curl -L -o images/welding_closeup.jpg "https://images.pexels.com/photos/160888/pexels-photo-160888.jpeg"
+curl -L -o images/workshop_team.jpg "https://images.pexels.com/photos/325576/pexels-photo-325576.jpeg"
+curl -L -o images/metal_sparks.jpg "https://images.pexels.com/photos/363666/pexels-photo-363666.jpeg"
+curl -L -o images/steel_project.jpg "https://images.pexels.com/photos/3707996/pexels-photo-3707996.jpeg"
+echo "Downloaded images to images/ (please verify licensing at source pages)." > images/README.txt
